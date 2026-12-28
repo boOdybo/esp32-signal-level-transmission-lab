@@ -1,0 +1,7 @@
+build/
+*.bin
+*.elf
+*.hex
+*.log
+*.exe
+.env
